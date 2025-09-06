@@ -1,7 +1,7 @@
 # Telegram Bot Configuration
 
 # Bot token from @BotFather - Replace with your actual bot token
-BOT_TOKEN = "7377489942:AAGC-JAQDfAVtmk0n4MhWDmZcCbg6g6qI1A"
+BOT_TOKEN = "YOUR_BOT_TOKEN"
 
 # Download settings
 DOWNLOAD_PATH = "./downloads/"
