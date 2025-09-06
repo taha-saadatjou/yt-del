@@ -25,6 +25,7 @@ A simple Python Telegram bot that downloads videos from YouTube and Instagram us
 2. Start a chat and send `/newbot`
 3. Follow the instructions to create your bot
 4. Copy the bot token (it looks like `123456789:ABCdefGHIjklMNOpqrsTUVwxyz`)
+5. Paste your bot token in ./config.py file instead of `YOUR_BOT_TOKEN`
 
 ### 3. Installation
 
